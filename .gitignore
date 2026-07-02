@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+.env
+.env.local
+data/*.db
+data/*.db-*
+_vendor_agency-agents/.git/
+.DS_Store

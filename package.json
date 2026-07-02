@@ -1,0 +1,21 @@
+{
+  "name": "the-founder",
+  "private": true,
+  "version": "0.1.0",
+  "description": "An AI agency control plane — orchestrate 232 specialized AI agents that work in harmony to build whatever you desire.",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -n server,ui -c yellow,cyan \"pnpm --filter @founder/server dev\" \"pnpm --filter @founder/ui dev\"",
+    "build": "pnpm --filter @founder/shared build && pnpm --filter @founder/server build && pnpm --filter @founder/ui build",
+    "start": "pnpm --filter @founder/server start",
+    "agents:sync": "node server/scripts/sync-agents.mjs"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.7.2"
+  },
+  "packageManager": "pnpm@9.15.0",
+  "engines": {
+    "node": ">=20"
+  }
+}

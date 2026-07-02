@@ -1,0 +1,6 @@
+packages:
+  - "packages/*"
+  - "server"
+  - "ui"
+allowBuilds:
+  esbuild: set this to true or false
